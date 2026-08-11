@@ -1,0 +1,262 @@
+/* ========================================
+   APP ROOT
+======================================== */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+}
+
+
+/* ========================================
+   COMMON SECTION HEADING
+======================================== */
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.section-heading > p:first-child {
+  margin: 0 0 12px;
+
+  color: #00adb5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.section-heading h2 span {
+  color: #00adb5;
+}
+
+.heading-line {
+  width: 60px;
+  height: 3px;
+
+  margin: 20px auto;
+
+  background: #00adb5;
+  border-radius: 10px;
+}
+
+.heading-description {
+  max-width: 650px;
+
+  margin: 0 auto;
+
+  color: #92929d;
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* ========================================
+   COMMON SECTION
+======================================== */
+
+section {
+  position: relative;
+  overflow: hidden;
+}
+
+section > div {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* ========================================
+   BACKGROUND GLOW
+======================================== */
+
+.about::before,
+.skills::before,
+.projects::before,
+.education::before,
+.experience::before,
+.achievements::before,
+.contact::before {
+  content: "";
+
+  position: absolute;
+
+  width: 250px;
+  height: 250px;
+
+  border-radius: 50%;
+
+  background: rgba(0, 173, 181, 0.04);
+
+  filter: blur(60px);
+
+  pointer-events: none;
+
+  z-index: 0;
+}
+
+.about::before,
+.education::before,
+.contact::before {
+  top: 10%;
+  left: -120px;
+}
+
+.skills::before,
+.projects::before,
+.experience::before,
+.achievements::before {
+  right: -120px;
+  bottom: 10%;
+}
+
+
+/* ========================================
+   COMMON BUTTON
+======================================== */
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-family: inherit;
+}
+
+
+/* ========================================
+   FOCUS ACCESSIBILITY
+======================================== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #00adb5;
+  outline-offset: 3px;
+}
+
+
+/* ========================================
+   TEXT SELECTION
+======================================== */
+
+::selection {
+  background: #00adb5;
+  color: #ffffff;
+}
+
+
+/* ========================================
+   LINKS
+======================================== */
+
+a {
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+
+/* ========================================
+   COMMON CARD EFFECT
+======================================== */
+
+.project-card,
+.education-card,
+.experience-card,
+.achievement-card,
+.contact-form {
+  will-change: transform;
+}
+
+
+/* ========================================
+   RESPONSIVE SECTION HEADINGS
+======================================== */
+
+@media (max-width: 900px) {
+  .section-heading h2 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section-heading {
+    max-width: 100%;
+  }
+
+  .section-heading > p:first-child {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .heading-line {
+    width: 50px;
+    margin: 16px auto;
+  }
+
+  .heading-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 400px) {
+  .section-heading h2 {
+    font-size: 29px;
+  }
+
+  .heading-description {
+    font-size: 13px;
+  }
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
