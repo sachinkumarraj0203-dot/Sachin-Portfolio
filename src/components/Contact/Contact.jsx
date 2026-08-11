@@ -41,7 +41,7 @@ function Contact() {
 
               {/* Email */}
               <a
-                href="mailto:YOUR_EMAIL@gmail.com"
+                href="mailto:Sachinraj7402@gmail.com"
                 className="contact-detail"
               >
                 <span className="contact-icon">
@@ -54,7 +54,7 @@ function Contact() {
                   </span>
 
                   <strong>
-                    YOUR_EMAIL@gmail.com
+                    Sachinraj7402@gmail.com
                   </strong>
                 </div>
               </a>
